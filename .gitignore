@@ -1,0 +1,11 @@
+venv/
+.claude/
+.idea/
+.DS_Store
+*.pyc
+__pycache__/
+*.log
+*.env
+en_US-ryan-medium.onnx
+en_US-ryan-medium-quantized.onnx
+en_US-ryan-medium.onnx.json

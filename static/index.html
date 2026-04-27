@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Echo Negotiator</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0f0f0f;
+      color: #e0e0e0;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      gap: 24px;
+    }
+    h1 { font-size: 2rem; letter-spacing: 0.05em; color: #00e5ff; }
+    #status {
+      font-size: 0.9rem;
+      color: #888;
+      min-height: 1.2em;
+    }
+    #mic-btn {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: none;
+      background: #1a1a2e;
+      color: #00e5ff;
+      font-size: 2rem;
+      cursor: pointer;
+      border: 2px solid #00e5ff;
+      transition: background 0.2s, transform 0.1s;
+    }
+    #mic-btn.active {
+      background: #00e5ff;
+      color: #0f0f0f;
+      transform: scale(1.08);
+    }
+    #transcript {
+      max-width: 520px;
+      width: 90%;
+      background: #1a1a2e;
+      border-radius: 12px;
+      padding: 16px 20px;
+      min-height: 60px;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #ccc;
+    }
+    #transcript .label { color: #00e5ff; font-weight: bold; margin-right: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Echo Negotiator</h1>
+  <p id="status">Click mic to connect</p>
+  <button id="mic-btn" title="Toggle mic">🎙</button>
+  <div id="transcript"><span class="label">...</span></div>
+
+  <script src="client.js"></script>
+</body>
+</html>

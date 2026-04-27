@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+websockets
+torch
+faster-whisper
+silero-vad
+piper-tts
+pydub
+numpy
+soundfile
+ollama
+aiofiles
+python-dotenv
